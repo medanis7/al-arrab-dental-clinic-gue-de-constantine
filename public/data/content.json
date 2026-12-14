@@ -1,0 +1,335 @@
+{
+  "site": {
+    "name": "Al Arrab Dental Clinic",
+    "nameAr": "عيادة العرّاب",
+    "fullNameAr": "عيادة العرّاب لزراعة وتجميل الأسنان",
+    "logo": "images/client/profile.jpg",
+    "favicon": "images/icons/favicon.png",
+    "phone": "0562 91 43 36",
+    "phoneIntl": "+213 562 91 43 36",
+    "phoneHref": "tel:+213562914336",
+    "whatsapp": "https://wa.me/213562914336",
+    "email": "alarrabdentalclinic16@gmail.com",
+    "city": "Gué de Constantine, Alger",
+    "address": "Gué de Constantine / Aïn Naâdja, Alger, Algérie",
+    "plusCode": "P33V+PQ6, Gué de Constantine",
+    "mapsUrl": "https://maps.google.com/?q=P33V%2BPQ6+Gu%C3%A9+de+Constantine+Alger",
+    "mapsEmbed": "https://maps.google.com/maps?q=P33V%2BPQ6%20Gu%C3%A9%20de%20Constantine%20Alger&z=15&output=embed",
+    "rating": { "value": "4,8", "count": 72 },
+    "social": {
+      "facebook": "https://www.facebook.com/share/14nWubfqkm/?mibextid=LQQJ4d",
+      "instagram": "https://www.instagram.com/al.arrab.dental.c/",
+      "linkedin": ""
+    }
+  },
+
+  "ui": {
+    "fr": {
+      "skip": "Aller au contenu",
+      "menu": "Menu",
+      "close": "Fermer",
+      "book": "Prendre rendez-vous",
+      "call": "Appeler",
+      "whatsapp": "WhatsApp",
+      "open": "Ouvert aujourd'hui",
+      "closed": "Fermé aujourd'hui",
+      "openNow": "Ouvert maintenant",
+      "closedNow": "Actuellement fermé",
+      "langLabel": "العربية",
+      "form": {
+        "title": "Demander un rendez-vous",
+        "subtitle": "Laissez vos coordonnées : nous vous rappelons pour confirmer un créneau.",
+        "name": "Nom et prénom",
+        "namePh": "Ex. Amina Benali",
+        "phone": "Téléphone",
+        "phonePh": "05 xx xx xx xx",
+        "service": "Motif de la visite",
+        "date": "Date souhaitée",
+        "message": "Message (optionnel)",
+        "messagePh": "Décrivez brièvement votre besoin…",
+        "submit": "Envoyer la demande",
+        "alt": "ou envoyer directement sur WhatsApp",
+        "required": "Merci de remplir votre nom et votre téléphone.",
+        "success": "Votre demande est prête. Choisissez comment nous l'envoyer :",
+        "sendMail": "Envoyer par e-mail",
+        "sendWa": "Envoyer sur WhatsApp",
+        "privacy": "Vos informations servent uniquement à organiser votre rendez-vous."
+      },
+      "hoursTitle": "Horaires d'ouverture",
+      "today": "aujourd'hui",
+      "footerNote": "Aperçu de démonstration créé par Anixis. Les photos d'ambiance sont temporaires et seront remplacées par les photos réelles du cabinet.",
+      "rights": "Tous droits réservés."
+    },
+    "ar": {
+      "skip": "الانتقال إلى المحتوى",
+      "menu": "القائمة",
+      "close": "إغلاق",
+      "book": "احجز موعدك",
+      "call": "اتصل",
+      "whatsapp": "واتساب",
+      "open": "مفتوح اليوم",
+      "closed": "مغلق اليوم",
+      "openNow": "مفتوح الآن",
+      "closedNow": "مغلق حاليًا",
+      "langLabel": "Français",
+      "form": {
+        "title": "اطلب موعدًا",
+        "subtitle": "اترك بياناتك وسنتصل بك لتأكيد الموعد المناسب.",
+        "name": "الاسم الكامل",
+        "namePh": "مثال: أمينة بن علي",
+        "phone": "رقم الهاتف",
+        "phonePh": "05 xx xx xx xx",
+        "service": "سبب الزيارة",
+        "date": "التاريخ المفضل",
+        "message": "رسالة (اختياري)",
+        "messagePh": "اشرح حالتك باختصار…",
+        "submit": "إرسال الطلب",
+        "alt": "أو أرسل مباشرة عبر واتساب",
+        "required": "يرجى إدخال الاسم ورقم الهاتف.",
+        "success": "طلبك جاهز. اختر طريقة الإرسال:",
+        "sendMail": "إرسال بالبريد الإلكتروني",
+        "sendWa": "إرسال عبر واتساب",
+        "privacy": "بياناتك تُستخدم فقط لتنظيم موعدك."
+      },
+      "hoursTitle": "أوقات العمل",
+      "today": "اليوم",
+      "footerNote": "نسخة تجريبية من إعداد Anixis. الصور المستعملة مؤقتة وستُستبدل بصور العيادة الحقيقية.",
+      "rights": "جميع الحقوق محفوظة."
+    }
+  },
+
+  "nav": [
+    { "href": "#services", "fr": "Services", "ar": "الخدمات" },
+    { "href": "#clinique", "fr": "La clinique", "ar": "العيادة" },
+    { "href": "#parcours", "fr": "Parcours", "ar": "مسار العلاج" },
+    { "href": "#avis", "fr": "Avis", "ar": "آراء المرضى" },
+    { "href": "#contact", "fr": "Contact", "ar": "اتصل بنا" }
+  ],
+
+  "hero": {
+    "fr": {
+      "eyebrow": "Gué de Constantine · Alger",
+      "title": "Retrouvez un sourire",
+      "accent": "qui vous ressemble",
+      "lead": "Implantologie et dentisterie esthétique à Gué de Constantine. Un diagnostic clair, des soins précis, et un plan de traitement expliqué étape par étape, sans jargon inutile.",
+      "ctaPrimary": "Prendre rendez-vous",
+      "ctaSecondary": "Appeler la clinique",
+      "ratingNote": "sur 72 avis Google",
+      "cardTitle": "Première visite",
+      "cardText": "Bilan complet et plan de traitement détaillé.",
+      "cardBadge": "Sans engagement"
+    },
+    "ar": {
+      "eyebrow": "جسر قسنطينة · الجزائر العاصمة",
+      "title": "ابتسامة مدروسة",
+      "accent": "تليق بك",
+      "lead": "زراعة وتجميل الأسنان في جسر قسنطينة. تشخيص واضح، علاج دقيق، وخطة علاج مشروحة خطوة بخطوة، دون تعقيد.",
+      "ctaPrimary": "احجز موعدك",
+      "ctaSecondary": "اتصل بالعيادة",
+      "ratingNote": "من 72 مراجعة على Google",
+      "cardTitle": "الزيارة الأولى",
+      "cardText": "فحص شامل وخطة علاج مفصلة.",
+      "cardBadge": "دون التزام"
+    }
+  },
+
+  "highlights": {
+    "fr": [
+      { "value": "4,8/5", "label": "Note Google sur 72 avis" },
+      { "value": "7j/7", "label": "Ouvert du lundi au dimanche" },
+      { "value": "2", "label": "Spécialités : implant & esthétique" }
+    ],
+    "ar": [
+      { "value": "4.8/5", "label": "تقييم Google من 72 مراجعة" },
+      { "value": "7/7", "label": "مفتوح من الاثنين إلى الأحد" },
+      { "value": "2", "label": "تخصصان: الزراعة والتجميل" }
+    ]
+  },
+
+  "services": {
+    "head": {
+      "fr": { "eyebrow": "Nos soins", "title": "Deux spécialités, une même exigence", "text": "La clinique se concentre sur ce qu'elle maîtrise le mieux : remplacer une dent avec précision et sublimer un sourire avec mesure." },
+      "ar": { "eyebrow": "خدماتنا", "title": "تخصصان ومستوى واحد من الإتقان", "text": "تركّز العيادة على ما تتقنه أكثر: تعويض الأسنان بدقة وتجميل الابتسامة باعتدال." }
+    },
+    "items": [
+      {
+        "id": "implant",
+        "icon": "tooth",
+        "image": "images/stock/implant-surgery.jpg",
+        "fr": { "title": "Implantologie dentaire", "text": "Remplacer une dent manquante par un implant stable et durable, avec un bilan préalable et un suivi de la cicatrisation.", "tags": ["Bilan préalable", "Suivi de cicatrisation"] },
+        "ar": { "title": "زراعة الأسنان", "text": "تعويض السن المفقود بزرعة ثابتة وطويلة الأمد، مع فحص مسبق ومتابعة لمراحل الالتئام.", "tags": ["فحص مسبق", "متابعة الالتئام"] }
+      },
+      {
+        "id": "esthétique",
+        "icon": "sparkles",
+        "image": "images/stock/implant.jpg",
+        "fr": { "title": "Esthétique & facettes", "text": "Corriger la forme, la teinte et l'alignement pour un sourire harmonieux, en respectant vos traits.", "tags": ["Facettes", "Éclat naturel"] },
+        "ar": { "title": "تجميل الأسنان والعدسات", "text": "تصحيح شكل الأسنان ولونها وانتظامها لابتسامة متناسقة تحترم ملامح وجهك.", "tags": ["العدسات", "مظهر طبيعي"] }
+      },
+      {
+        "id": "blanchiment",
+        "icon": "sun",
+        "image": "images/stock/dentist.jpg",
+        "fr": { "title": "Blanchiment", "text": "Éclaircir la teinte des dents au cabinet, avec un protocole adapté à la sensibilité de vos dents.", "tags": ["Au cabinet", "Protocole doux"] },
+        "ar": { "title": "تبييض الأسنان", "text": "تفتيح لون الأسنان في العيادة ببروتوكول يراعي حساسية أسنانك.", "tags": ["في العيادة", "بروتوكول لطيف"] }
+      },
+      {
+        "id": "couronnes",
+        "icon": "crown",
+        "image": "images/stock/clinic-room-2.jpg",
+        "fr": { "title": "Couronnes & prothèses", "text": "Restaurer une dent abîmée ou renouveler une ancienne prothèse avec un rendu naturel.", "tags": ["Rendu naturel", "Ajustement précis"] },
+        "ar": { "title": "التيجان والتركيبات", "text": "ترميم السن التالف أو تجديد تركيبة قديمة، بمظهر طبيعي وتثبيت دقيق.", "tags": ["مظهر طبيعي", "ضبط دقيق"] }
+      },
+      {
+        "id": "soins",
+        "icon": "shield",
+        "image": "images/stock/treatment.jpg",
+        "fr": { "title": "Soins & urgences", "text": "Douleur, dent cassée ou abcès : une prise en charge rapide pour soulager et stabiliser.", "tags": ["Douleur", "Dent cassée"] },
+        "ar": { "title": "العلاجات والحالات المستعجلة", "text": "ألم، سن مكسور أو خراج: تكفّل سريع للتخفيف وتثبيت الحالة.", "tags": ["ألم", "سن مكسور"] }
+      },
+      {
+        "id": "bilan",
+        "icon": "calendar",
+        "image": "images/stock/clinic-room.jpg",
+        "fr": { "title": "Bilan & plan de traitement", "text": "Un premier rendez-vous pour comprendre votre situation et repartir avec un plan clair, priorisé et sans surprise.", "tags": ["Diagnostic", "Plan détaillé"] },
+        "ar": { "title": "الفحص وخطة العلاج", "text": "موعد أول لفهم حالتك والخروج بخطة واضحة، مرتبة حسب الأولوية ودون مفاجآت.", "tags": ["تشخيص", "خطة مفصلة"] }
+      }
+    ]
+  },
+
+  "about": {
+    "image": "images/stock/hero-clinic.jpg",
+    "imageSmall": "images/stock/tools.jpg",
+    "fr": {
+      "eyebrow": "La clinique",
+      "title": "Une dentisterie calme, expliquée et sans pression",
+      "text": "Beaucoup de patients arrivent après avoir repoussé leurs soins par peur ou par manque d'information. Notre priorité : comprendre votre situation, vous montrer ce qui se passe, puis avancer à votre rythme.",
+      "points": [
+        { "title": "Diagnostic transparent", "text": "Nous distinguons ce qui est urgent de ce qui peut attendre, et nous vous disons pourquoi." },
+        { "title": "Hygiène & stérilisation", "text": "Protocoles de stérilisation rigoureux et matériel à usage unique lorsque nécessaire." },
+        { "title": "Approche confortable", "text": "Anesthésie adaptée et gestes doux pour un moment le plus serein possible." },
+        { "title": "Suivi réel", "text": "Un contrôle après les soins et un accès direct pour vos questions." }
+      ]
+    },
+    "ar": {
+      "eyebrow": "العيادة",
+      "title": "طب أسنان هادئ، مشروح ودون ضغط",
+      "text": "كثير من المرضى يصلون بعد تأجيل العلاج خوفًا أو نقصًا في المعلومة. أولويتنا: فهم حالتك، شرح ما يحدث، ثم التقدم بالوتيرة التي تناسبك.",
+      "points": [
+        { "title": "تشخيص شفاف", "text": "نميّز بين ما هو مستعجل وما يمكن تأجيله، ونشرح لك السبب." },
+        { "title": "النظافة والتعقيم", "text": "بروتوكولات تعقيم صارمة وأدوات ذات استعمال واحد عند الحاجة." },
+        { "title": "تجربة مريحة", "text": "تخدير مناسب وتعامل لطيف لأقصى قدر من الراحة." },
+        { "title": "متابعة حقيقية", "text": "مراقبة بعد العلاج وقناة تواصل مباشرة لأسئلتك." }
+      ]
+    }
+  },
+
+  "process": {
+    "head": {
+      "fr": { "eyebrow": "Comment ça se passe", "title": "Quatre étapes, aucune zone d'ombre", "text": "Du premier message au contrôle final, vous savez toujours où vous en êtes." },
+      "ar": { "eyebrow": "كيف تسير الأمور", "title": "أربع خطوات دون أي غموض", "text": "من أول رسالة إلى الفحص النهائي، تعرف دائمًا أين أنت." }
+    },
+    "steps": [
+      { "fr": { "title": "Premier contact", "text": "Appelez ou écrivez sur WhatsApp : nous proposons un créneau rapidement." }, "ar": { "title": "أول تواصل", "text": "اتصل أو راسلنا على واتساب، ونقترح عليك موعدًا في أقرب وقت." } },
+      { "fr": { "title": "Consultation & bilan", "text": "Examen complet, radiographie si nécessaire, et écoute de vos attentes." }, "ar": { "title": "الاستشارة والفحص", "text": "فحص شامل، أشعة عند الحاجة، والاستماع لانتظاراتك." } },
+      { "fr": { "title": "Plan clair", "text": "Un devis détaillé, étape par étape, avec les délais et les alternatives." }, "ar": { "title": "خطة واضحة", "text": "عرض مفصل خطوة بخطوة مع المدد والبدائل المتاحة." } },
+      { "fr": { "title": "Traitement & suivi", "text": "Les soins se déroulent comme prévu, puis un contrôle vérifie le résultat." }, "ar": { "title": "العلاج والمتابعة", "text": "تنفيذ العلاج حسب الخطة، ثم فحص للتأكد من النتيجة." } }
+    ]
+  },
+
+  "gallery": {
+    "head": {
+      "fr": { "eyebrow": "En images", "title": "Un cadre pensé pour rassurer", "text": "Lumière, propreté, silence : l'environnement fait partie du soin." },
+      "ar": { "eyebrow": "بالصور", "title": "فضاء مصمم ليمنحك الطمأنينة", "text": "الإضاءة، النظافة والهدوء: المكان جزء من العلاج." }
+    },
+    "items": [
+      { "src": "images/stock/clinic-room-2.jpg", "fr": "Salle de soins lumineuse", "ar": "غرفة علاج مضيئة" },
+      { "src": "images/stock/tools.jpg", "fr": "Équipement de précision", "ar": "تجهيزات دقيقة" },
+      { "src": "images/stock/clinic-room.jpg", "fr": "Analyse du bilan radiographique", "ar": "تحليل الصور الشعاعية" },
+      { "src": "images/stock/hero-clinic.jpg", "fr": "Espace de soins", "ar": "فضاء العلاج" },
+      { "src": "images/stock/treatment.jpg", "fr": "Explication au patient", "ar": "شرح للمريض" },
+      { "src": "images/stock/implant.jpg", "fr": "Esthétique du sourire", "ar": "تجميل الابتسامة" }
+    ]
+  },
+
+  "reviews": {
+    "head": {
+      "fr": { "eyebrow": "Avis patients", "title": "La confiance se mesure", "text": "Une note de 4,8 sur 72 avis Google, portée par des patients du quartier et d'ailleurs." },
+      "ar": { "eyebrow": "آراء المرضى", "title": "الثقة تُقاس بالأرقام", "text": "تقييم 4.8 من 72 مراجعة على Google، من مرضى من الحي ومن خارجه." }
+    },
+    "items": [
+      { "quote": { "fr": "J'avais peur de la pose d'implant : on m'a tout expliqué avant. La suite s'est passée sans stress et le résultat est naturel.", "ar": "كنت خائفة من الزرعة، لكن شرحوا لي كل شيء قبل البدء. مرّت العملية دون توتر والنتيجة طبيعية." }, "author": { "fr": "Patiente · implant", "ar": "مريضة · زراعة" }, "meta": { "fr": "Gué de Constantine", "ar": "جسر قسنطينة" } },
+      { "quote": { "fr": "Accueil chaleureux et travail soigné. J'ai fait des facettes, le rendu est discret, exactement ce que je voulais.", "ar": "استقبال لطيف وعمل متقن. قمت بالعدسات، والنتيجة طبيعية جدًا كما أردت." }, "author": { "fr": "Patiente · esthétique", "ar": "مريضة · تجميل" }, "meta": { "fr": "Aïn Naâdja", "ar": "عين النعجة" } },
+      { "quote": { "fr": "Prise en charge rapide pour une douleur un dimanche. J'ai été soulagé le jour même.", "ar": "تم استقبالي بسرعة لألم شديد يوم أحد، وارتاحت حالتي في نفس اليوم." }, "author": { "fr": "Patient · urgence", "ar": "مريض · حالة مستعجلة" }, "meta": { "fr": "Alger", "ar": "الجزائر" } }
+    ]
+  },
+
+  "faq": {
+    "head": {
+      "fr": { "eyebrow": "Questions fréquentes", "title": "Ce que les patients demandent le plus", "text": "" },
+      "ar": { "eyebrow": "أسئلة متكررة", "title": "أكثر ما يسأل عنه المرضى", "text": "" }
+    },
+    "items": [
+      { "q": { "fr": "Faut-il une ordonnance pour un premier rendez-vous ?", "ar": "هل أحتاج وصفة طبية للموعد الأول؟" }, "a": { "fr": "Non. Vous pouvez venir directement. Si vous avez une radiographie récente, apportez-la : cela fait gagner du temps au bilan.", "ar": "لا. يمكنك الحضور مباشرة. وإن كانت لديك صورة أشعة حديثة، أحضرها لتسريع الفحص." } },
+      { "q": { "fr": "Combien de temps prend un implant ?", "ar": "كم يستغرق تركيب الزرعة؟" }, "a": { "fr": "La pose dure généralement entre 45 et 90 minutes. La cicatrisation puis la couronne finale s'étalent sur quelques mois selon le cas.", "ar": "يستغرق التركيب عادة بين 45 و90 دقيقة. أما الالتئام والتاج النهائي فيمتدان على بضعة أشهر حسب الحالة." } },
+      { "q": { "fr": "Est-ce que c'est douloureux ?", "ar": "هل العلاج مؤلم؟" }, "a": { "fr": "L'intervention se fait sous anesthésie locale. Une gêne légère les premiers jours est normale et se gère avec un traitement adapté.", "ar": "يتم التدخل تحت تخدير موضعي. انزعاج خفيف في الأيام الأولى أمر طبيعي ويُعالج بدواء مناسب." } },
+      { "q": { "fr": "Comment se passe le règlement ?", "ar": "كيف تتم عملية الدفع؟" }, "a": { "fr": "Le règlement se fait à la clinique. Les modalités et le détail des coûts sont précisés dans le devis remis après le bilan.", "ar": "يتم الدفع في العيادة، وتُوضّح الطريقة وتفاصيل التكلفة في العرض المقدم بعد الفحص." } }
+    ]
+  },
+
+  "hours": {
+    "fr": [
+      { "day": "Lundi", "time": "08:30 – 18:30" },
+      { "day": "Mardi", "time": "08:30 – 18:30" },
+      { "day": "Mercredi", "time": "08:30 – 18:30" },
+      { "day": "Jeudi", "time": "08:30 – 18:30" },
+      { "day": "Vendredi", "time": "14:00 – 18:30" },
+      { "day": "Samedi", "time": "08:30 – 18:30" },
+      { "day": "Dimanche", "time": "08:30 – 18:30" }
+    ],
+    "ar": [
+      { "day": "الإثنين", "time": "08:30 – 18:30" },
+      { "day": "الثلاثاء", "time": "08:30 – 18:30" },
+      { "day": "الأربعاء", "time": "08:30 – 18:30" },
+      { "day": "الخميس", "time": "08:30 – 18:30" },
+      { "day": "الجمعة", "time": "14:00 – 18:30" },
+      { "day": "السبت", "time": "08:30 – 18:30" },
+      { "day": "الأحد", "time": "08:30 – 18:30" }
+    ],
+    "opens": [
+      ["08:30", "18:30"],
+      ["08:30", "18:30"],
+      ["08:30", "18:30"],
+      ["08:30", "18:30"],
+      ["14:00", "18:30"],
+      ["08:30", "18:30"],
+      ["08:30", "18:30"]
+    ]
+  },
+
+  "contact": {
+    "head": {
+      "fr": { "eyebrow": "Rendez-vous", "title": "Parlons de votre sourire", "text": "Appelez, écrivez sur WhatsApp ou remplissez le formulaire. Nous répondons pendant les horaires d'ouverture." },
+      "ar": { "eyebrow": "المواعيد", "title": "لنتحدث عن ابتسامتك", "text": "اتصل، راسلنا على واتساب أو املأ النموذج. نجيب خلال أوقات العمل." }
+    },
+    "labels": {
+      "fr": { "address": "Adresse", "phone": "Téléphone", "email": "E-mail", "hours": "Horaires", "directions": "Itinéraire Google Maps", "social": "Suivez la clinique" },
+      "ar": { "address": "العنوان", "phone": "الهاتف", "email": "البريد الإلكتروني", "hours": "أوقات العمل", "directions": "الاتجاهات على Google Maps", "social": "تابع العيادة" }
+    }
+  },
+
+  "footer": {
+    "fr": {
+      "tagline": "Implantologie et dentisterie esthétique à Gué de Constantine, Alger.",
+      "linksTitle": "Navigation",
+      "contactTitle": "Contact",
+      "legal": "Aperçu de démonstration — Anixis"
+    },
+    "ar": {
+      "tagline": "زراعة وتجميل الأسنان في جسر قسنطينة، الجزائر العاصمة.",
+      "linksTitle": "التنقل",
+      "contactTitle": "التواصل",
+      "legal": "نسخة تجريبية — Anixis"
+    }
+  }
+}
